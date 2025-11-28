@@ -1,0 +1,22 @@
+package com.example.demo;
+
+import com.example.demo.Mapper.UserMapper;
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class DemoApplicationTests {
+	@Autowired
+	private UserMapper userMapper;
+
+	@Test
+	public void test() {
+		userMapper.List().stream().forEach(System.out::println);
+	}
+
+	@Test
+	void contextLoads() {
+	}
+
+}
